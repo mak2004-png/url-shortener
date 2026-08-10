@@ -17,7 +17,10 @@ jobs:
 
       - name: Build and test
         run: ./mvnw clean package
-
+        env:
+          SPRING_DATASOURCE_URL: jdbc:mysql://localhost:3306/url_shortener_db
+          SPRING_DATASOURCE_USERNAME: root
+          SPRING_DATASOURCE_PASSWORD: 2004khan
     services:
         mysql:
             image: mysql:8.0
